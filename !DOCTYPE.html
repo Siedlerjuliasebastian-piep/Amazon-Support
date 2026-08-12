@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hilfe und Kundenservice - Amazon Kundenservice</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Amazon Font & Style overrides */
+        body {
+            font-family: "Amazon Ember", Arial, sans-serif;
+            color: #0f1111;
+            background-color: #ffffff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .amz-link {
+            color: #0066c0;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .amz-link:hover {
+            color: #c45500;
+            text-decoration: underline;
+        }
+
+        .amz-sidebar-link {
+            color: #0066c0;
+            display: block;
+            font-size: 13px;
+            line-height: 19px;
+            margin-bottom: 6px;
+        }
+        .amz-sidebar-link:hover {
+            color: #c45500;
+            text-decoration: underline;
+        }
+
+        .amz-search-input {
+            border: 1px solid #888888;
+            border-radius: 4px;
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.1);
+            transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+        }
+        .amz-search-input:focus {
+            outline: none;
+            border-color: #e77600;
+            box-shadow: 0 0 3px 2px rgba(228, 121, 17, 0.5);
+        }
+
+        .amz-card {
+            border: 1px solid #d5d9d9;
+            border-radius: 8px;
+            background-color: #ffffff;
+        }
+
+        .amz-notice-box {
+            border-left: 4px solid #0066c0;
+            background-color: #f4f8fa;
+            border-radius: 4px 8px 8px 4px;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 min-h-screen">
+
+    <!-- Main Outer Wrapper -->
+    <div class="max-w-[1280px] mx-auto px-4 py-4">
+
+        <!-- Top Header: Title from Screenshot -->
+        <header class="mb-4 pb-2 border-b border-gray-100">
+            <h1 class="text-2xl font-bold tracking-tight text-[#0f1111]">Hilfe und Kundenservice</h1>
+        </header>
+
+        <!-- Layout Grid: Sidebar + Main Content -->
+        <div class="flex flex-col md:flex-row gap-6">
+
+            <!-- Left Sidebar Navigation -->
+            <aside class="w-full md:w-[240px] shrink-0 border-r-0 md:border-r border-gray-200 pr-0 md:pr-4">
+                <!-- Back Link -->
+                <div class="mb-4">
+                    <a href="#" class="amz-link text-xs flex items-center gap-1 font-medium">
+                        <span class="text-gray-500">&lsaquo;</span> Alle Hilfethemen
+                    </a>
+                </div>
+
+                <!-- Sidebar Section Heading -->
+                <h2 class="font-bold text-[15px] leading-tight text-[#0f1111] mb-3">
+                    Mein Konto verwalten
+                </h2>
+
+                <!-- Navigation Links List -->
+                <nav class="space-y-[2px]">
+                    <a href="#" class="amz-sidebar-link">Kontoeinstellungen</a>
+                    <a href="#" class="amz-sidebar-link">Ein Einkaufsprofil hinzufügen</a>
+                    <a href="#" class="amz-sidebar-link">Was sind Einkaufsprofile?</a>
+                    <a href="#" class="amz-sidebar-link">Bestellinformationen ändern</a>
+                    <a href="#" class="amz-sidebar-link">Artikel und Bestellungen stornieren</a>
+                    <a href="#" class="amz-sidebar-link">Archivierte Bestellungen anzeigen</a>
+                    <a href="#" class="amz-sidebar-link">Adressen hinzufügen, löschen und verwalten</a>
+                    <a href="#" class="amz-sidebar-link font-semibold text-[#0f1111]">Gutschein-Guthaben einsehen</a>
+                    <a href="#" class="amz-sidebar-link">Zahlungsarten verwalten</a>
+                    <a href="#" class="amz-sidebar-link">Alternative Zahlungsmethoden verwalten</a>
+                    <a href="#" class="amz-sidebar-link">Standardzahlungsmethode auswählen</a>
+                    <a href="#" class="amz-sidebar-link">Amazon-Konten auf Mobilgeräten verwalten</a>
+                    <a href="#" class="amz-sidebar-link">Kontoschließung und Datenlöschung anfordern</a>
+                    <a href="#" class="amz-sidebar-link">Auf der Amazon-Website bei deinem Amazon-Konto abmelden</a>
+                    <a href="#" class="amz-sidebar-link">In der Amazon Shopping-App beim Amazon-Konto abmelden</a>
+                    <a href="#" class="amz-sidebar-link">Was sind mit Mobiltelefonnummer verknüpfte Konten?</a>
+                </nav>
+            </aside>
+
+            <!-- Main Content Area -->
+            <main class="flex-1 max-w-[850px]">
+                
+                <!-- Search Section -->
+                <section class="mb-6">
+                    <label for="help-search" class="block font-bold text-base mb-1.5 text-[#0f1111]">
+                        Weitere Lösungen finden
+                    </label>
+                    <div class="relative max-w-[460px]">
+                        <div class="absolute inset-y-0 left-0 pl-2.5 flex items-center pointer-events-none">
+                            <!-- Search Glass Icon -->
+                            <svg class="h-4 w-4 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                            </svg>
+                        </div>
+                        <input type="text" id="help-search" class="amz-search-input w-full pl-8 pr-3 py-1.5 text-sm text-gray-900" placeholder="">
+                    </div>
+                </section>
+
+                <!-- Breadcrumb -->
+                <div class="text-xs mb-3 text-gray-600">
+                    <a href="#" class="amz-link">Mein Konto verwalten</a> &rsaquo;
+                </div>
+
+                <!-- Page Title / Section Title -->
+                <h2 class="text-2xl font-bold text-[#0f1111] mb-3">
+                    Stellungnahme des Amazon-Kundenservice
+                </h2>
+
+                <!-- Official Support Letter Container -->
+                <div class="amz-card p-6 mb-8 border border-gray-300 shadow-sm">
+                    
+                    <!-- Official Header Badge -->
+                    <div class="flex items-center justify-between border-b border-gray-200 pb-3 mb-4">
+                        <div class="flex items-center gap-2">
+                            <!-- Amazon Logo / Icon -->
+                            <span class="bg-[#232f3e] text-white font-bold text-xs px-2.5 py-1 rounded">
+                                amazon.de
+                            </span>
+                            <span class="text-xs text-gray-500">Offizielle Kundenservice-Mitteilung</span>
+                        </div>
+                        <span class="text-xs text-gray-500" id="current-date"></span>
+                    </div>
+
+                    <!-- User Requested Text Block -->
+                    <div class="text-[15px] leading-relaxed text-[#0f1111] space-y-4">
+                        <p class="font-normal">
+                            Das Amazon-Team möchte sich in aller Form bei Ihnen, Frau Siedler, für die entstandenen Unannehmlichkeiten entschuldigen. Es tut uns außerordentlich leid zu hören, dass Ihre erwartete Sendung aufgrund eines schwerwiegenden Fehlers in unserer Versandabwicklung abhanden gekommen ist.
+                        </p>
+                        <p class="font-normal">
+                            Wir verstehen vollkommen, wie frustrierend es ist, auf wichtige Artikel zu warten, und wir nehmen Ihr Anliegen sehr ernst. Da wir aufgrund der aktuellen Verzögerung während der kommenden fünf Tage keine unmittelbare Nachbesserung leisten können, möchten wir Ihnen als kleine Entschädigung für die Wartezeit und die Mühen einen 5-Euro-Amazon-Gutschein zukommen lassen.
+                        </p>
+                        <p class="font-normal">
+                            Wir versichern Ihnen, dass wir unsere internen Abläufe streng überprüfen, um derartige Pannen in der Zukunft zu vermeiden. Wir danken Ihnen herzlich für Ihre Geduld und Ihr Verständnis in dieser Angelegenheit.
+                        </p>
+                    </div>
+
+                    <!-- Interactive Voucher Callout Box -->
+                    <div class="mt-6 p-4 amz-notice-box flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 border border-blue-200">
+                        <div class="flex items-start gap-3">
+                            <div class="bg-blue-600 text-white p-2 rounded-full mt-0.5">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V6a2 2 0 10-2 2h2zm0 13C10.832 19.877 9.422 19 7.5 19c-1.25 0-2.427.25-3.5.75V5.75C5.073 5.25 6.25 5 7.5 5c1.922 0 3.332.877 4.5 2.083C13.168 5.877 14.578 5 16.5 5c1.25 0 2.427.25 3.5.75v14c-1.073-.5-2.25-.75-3.5-.75-1.922 0-3.332.877-4.5 2.083z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-900">Ihr 5-Euro-Gutscheincode</h4>
+                                <p class="text-xs text-gray-600">Der Gutschein wurde Ihrem Kundenkonto gutgeschrieben oder kann direkt eingelöst werden:</p>
+                                <code class="inline-block mt-1 bg-white border border-gray-300 rounded px-2.5 py-1 text-sm font-mono font-bold text-gray-800 tracking-wider">
+                                    AMZN-FEHL-0861-9B8T
+                                </code>
+                            </div>
+                        </div>
+                        <button onclick="copyVoucherCode()" id="copy-btn" class="shrink-0 bg-[#ffd814] hover:bg-[#f7ca00] active:bg-[#f0b800] border border-[#fcd200] rounded-lg px-4 py-1.5 text-xs font-semibold text-gray-900 shadow-sm transition">
+                            Code kopieren
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Additional Standard Support Sections (from Screenshot) -->
+                <div class="space-y-6 pt-2 text-[#0f1111]">
+                    
+                    <section>
+                        <h3 class="text-xl font-bold mb-2">So erhältst du Support vom Kundenservice</h3>
+                        <p class="text-sm leading-relaxed mb-3">
+                            Um rund um die Uhr auf den Support zuzugreifen, gehe zu <a href="#" class="amz-link">Kundenservice</a> und wähle die Option aus, die zu deiner Frage oder dem Problem passt.
+                        </p>
+                        <p class="text-sm leading-relaxed">
+                            Du kannst häufige Anliegen zu deinen Bestellungen und deinem Konto auch direkt über die folgenden Self-Service Optionen verwalten.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h3 class="text-xl font-bold mb-2">Deine Bestellungen verwalten</h3>
+                        <p class="text-sm leading-relaxed mb-2">
+                            Unter <a href="#" class="amz-link">Meine Bestellungen</a> kannst du die meisten Probleme mit deinen Einkäufen selbst lösen. Zum Beispiel:
+                        </p>
+                        <ul class="list-disc pl-6 text-sm space-y-1 text-gray-800">
+                            <li>Anzeige, Bearbeitung und Stornierung von Bestellungen.</li>
+                            <li>Sendungsverfolgung</li>
+                            <li>Starte eine Rücksendung oder einen Ersatz.</li>
+                            <li>Anzeige von Rechnungen.</li>
+                            <li>Hilfe bei einer Bestellung, an der ein Marketplace-Verkäufer beteiligt war.</li>
+                        </ul>
+                        <p class="text-sm leading-relaxed mt-3">
+                            Unter <a href="#" class="amz-link">Meine Rückgaben</a> kannst du deine Rückgaben und den Rückerstattungsstatus einsehen.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h3 class="text-xl font-bold mb-2">Verwalte deine Informationen unter Mein Konto</h3>
+                        <p class="text-sm leading-relaxed">
+                            Passe deine Kontoeinstellungen, Zahlungsarten und Sicherheitseinstellungen bequem online an.
+                        </p>
+                    </section>
+
+                </div>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- Simple helper scripts -->
+    <script>
+        // Set dynamic date in header
+        document.getElementById('current-date').textContent = new Date().toLocaleDateString('de-DE', {
+            day: '2-digit',
+            month: '2-digit',
+            year: 'numeric'
+        });
+
+        // Copy Voucher Code functionality
+        function copyVoucherCode() {
+            const code = 'AMZN-FEHL-0861-9B8T';
+            
+            // Clipboard fallback for iframe environments
+            const tempInput = document.createElement('input');
+            tempInput.value = code;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById('copy-btn');
+            const originalText = btn.textContent;
+            btn.textContent = 'Kopiert! ✓';
+            btn.classList.add('bg-green-100', 'border-green-400');
+
+            setTimeout(() => {
+                btn.textContent = originalText;
+                btn.classList.remove('bg-green-100', 'border-green-400');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
